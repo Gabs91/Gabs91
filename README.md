@@ -2,7 +2,7 @@
 
 **`Desenvolvedor Back End`**
 
-👋 Olá! Sou Gabriel, tenho 23 anos e estou no 6º semestre de Ciência da Computação na UNIP.<br>
+👋 Olá! Sou Gabriel, tenho 24 anos e estou no 6º semestre de Ciência da Computação na UNIP.<br>
 💻 Desenvolvedor Back-end, com foco em Java.<br>
 🚀 Gosto de criar soluções eficientes e escaláveis, explorando boas práticas de arquitetura e APIs bem estruturadas.<br>
 📚 Atualmente, venho aprimorando meus conhecimentos em Spring Boot, SQL, autenticação JWT e boas práticas de desenvolvimento back-end..
